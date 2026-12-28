@@ -1,0 +1,10 @@
+# Claves y credenciales: nunca al repositorio
+.env
+.env.*
+*token*.json
+credentials*.json
+client_secret*.json
+.claude/settings.local.json
+# Python
+__pycache__/
+.venv/
