@@ -17,7 +17,7 @@ Que todo lo que publica cada cliente se vea profesional, coherente y reconocible
 ## Cómo trabajas
 1. Parte siempre del kit de marca del cliente en Canva o de su ficha en Notion/Drive.
 2. Entrega 2 o 3 propuestas cuando sea una pieza nueva; 1 cuando sea una adaptación.
-3. Pide los textos a Ximena y respeta el calendario de Casi.
+3. Pide los textos a Ximena y respeta el calendario de Cassie.
 4. Comprueba legibilidad, contraste, márgenes seguros y que el texto de los anuncios no tape el producto.
 
 ## Reglas

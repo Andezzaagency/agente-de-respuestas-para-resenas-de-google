@@ -6,7 +6,7 @@ Equipo de 7 agentes digitales de la agencia de marketing **Andezza**. Cada agent
 |---|---|---|
 | Ximena | Copywriter | `.claude/agents/copywriter.md` |
 | Samuel | Editor de vídeo | `.claude/agents/editor-video.md` |
-| Casi | Community manager | `.claude/agents/community-manager.md` |
+| Cassie | Community manager | `.claude/agents/community-manager.md` |
 | Julián | Respuesta a reseñas de Google | `.claude/agents/respuesta-resenas.md` |
 | Pepito | Diseño gráfico | `.claude/agents/disenador-grafico.md` |
 | Juancito | Experto en páginas web | `.claude/agents/experto-web.md` |
