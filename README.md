@@ -17,7 +17,7 @@ Equipo de 7 agentes digitales de la agencia de marketing **Andezza**. Cada agent
 ## Horario
 Los agentes trabajan de lunes a viernes de 8:00 a 17:00 (hora local). Fuera de ese horario duermen.
 
-Las funciones automáticas están **desactivadas** hasta que se confirme cuáles activar.
+Ximena, Samuel, Cassie, Pepito y Juancito trabajan los encargos de ClickUp cada hora en ese horario: ver `TURNO.md`. Julián y Camaleón aún no están activos.
 
 ## Credenciales (no se guardan aquí)
 Julián necesita `GBP_CLIENT_ID`, `GBP_CLIENT_SECRET` y `GBP_REFRESH_TOKEN` en la configuración del entorno. No subas nunca claves ni archivos `.env` a este repositorio.
