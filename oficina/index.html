@@ -87,7 +87,7 @@ code{font-size:14px;overflow-wrap:anywhere}
   <div class="hl"><span>0:00</span><span>8:00</span><span>17:00</span><span>24:00</span></div>
   <p style="margin-top:12px">En horario (hora de Madrid), los agentes trabajan en su departamento y bajan de vez en cuando a la cafetería. Fuera de horario y los fines de semana, duermen en su mesa y la oficina apaga las luces.</p>
   <h3>Funciones automáticas</h3>
-  <p><span class="pill"><i style="background:#1f4fd8"></i>Activas para 5 agentes</span> Ximena, Samuel, Cassie, Pepito y Juancito revisan cada hora la lista "Agentes Andezza" de ClickUp y las tareas con su etiqueta. Dejan el trabajo en "revisión interna" y nunca publican nada por su cuenta. Julián y Camaleón siguen sin activar.</p>
+  <p><span class="pill"><i style="background:#1f4fd8"></i>Samuel activo</span> Samuel edita los vídeos que dejáis en Google Drive: formato vertical, sin silencios, subtítulos, logo, intro, cierre y música. Los demás agentes se irán activando uno a uno.</p>
  </div>
 </div>
 </div></section>
@@ -152,7 +152,7 @@ function show(i){
  if(i<0){info.innerHTML=`<h2>Coworking y cafetería</h2><p class="role">Zona común de la oficina</p><p>Mesa larga de trabajo compartido, sofás, recepción y cafetería. Los agentes vienen aquí a por café entre tarea y tarea durante el horario laboral.</p><p class="hint">Pulsa un agente o su botón para ver su departamento.</p>`;return}
  const a=AG[i];
  info.innerHTML=`<h2>${esc(a.n)}</h2><p class="role">Departamento de ${esc(a.r)} · lo dirige ${esc(a.n)}</p>
- <span class="pill"><i style="background:${a.st[1]}"></i>${esc(a.st[0])}</span>${a.st[1]===ok?'<span class="pill"><i style="background:#1f4fd8"></i>Turno activo en ClickUp</span>':'<span class="pill"><i style="background:#8a8a8a"></i>Funciones sin activar</span>'}
+ <span class="pill"><i style="background:${a.st[1]}"></i>${esc(a.st[0])}</span>${a.id==='editor-video'?'<span class="pill"><i style="background:#1f4fd8"></i>Edita vídeos desde Google Drive</span>':'<span class="pill"><i style="background:#8a8a8a"></i>Funciones sin activar</span>'}
  <h3>Misión</h3><p>${esc(a.m)}</p>
  <h3>Qué hace</h3><ul>${a.k.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
  <h3>Herramientas</h3><div class="chips">${a.h.map(x=>`<span>${esc(x)}</span>`).join('')}</div>
